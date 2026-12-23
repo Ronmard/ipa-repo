@@ -1,0 +1,10 @@
+{
+  "name": "Ronmard Apps",
+  "identifier": "com.ronmard.ipa-repo",
+  "subtitle": "iOS and tvOS builds by Ronmard",
+  "description": "Unsigned apps for installation with your own signing identity. Check platform and minimum OS before installing.",
+  "website": "https://github.com/Ronmard/ipa-repo",
+  "tintColor": "2856A8",
+  "apps": [],
+  "news": []
+}
