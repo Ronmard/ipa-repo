@@ -107,6 +107,31 @@
       "buildVersion": "3"
     },
     {
+      "bundleIdentifier": "com.personal.notezy.Notezy",
+      "developerName": "Ronmard",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "9",
+          "date": "2026-12-23T21:51:20Z",
+          "localizedDescription": "Initial source release for iOS.",
+          "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/notezy-v1.0-b9/notezy-v1.0-b9.ipa",
+          "size": 19342192,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "name": "Notezy",
+      "iconURL": "https://raw.githubusercontent.com/Ronmard/ipa-repo/main/icons/com.personal.notezy.Notezy.png",
+      "localizedDescription": "Notezy for iOS. Initial source release for iOS.",
+      "version": "1.0",
+      "versionDate": "2026-12-23T21:51:20Z",
+      "versionDescription": "Initial source release for iOS.",
+      "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/notezy-v1.0-b9/notezy-v1.0-b9.ipa",
+      "size": 19342192,
+      "minOSVersion": "26.0",
+      "buildVersion": "9"
+    },
+    {
       "bundleIdentifier": "com.pyksel.nuviotvos",
       "developerName": "Ronmard",
       "versions": [
