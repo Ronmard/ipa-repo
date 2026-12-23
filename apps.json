@@ -29,7 +29,14 @@
       "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/fitbridge-v1.0.0-b6/fitbridge-v1.0.0-b6.ipa",
       "size": 557947,
       "minOSVersion": "17.0",
-      "buildVersion": "6"
+      "buildVersion": "6",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSHealthShareUsageDescription": "FitBridge reads existing Apple Health workouts to detect duplicates within a 60-second window before syncing Zwift activities.",
+          "NSHealthUpdateUsageDescription": "FitBridge writes complete Zwift and FIT workout telemetry — including heart rate, power, cadence, speed, distance, active calories, and optional routes — directly to Apple Health."
+        }
+      }
     },
     {
       "bundleIdentifier": "com.personal.flighttracker",
@@ -54,7 +61,13 @@
       "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/flight-tracker-v1.0.0-b1/flight-tracker-v1.0.0-b1.ipa",
       "size": 3861876,
       "minOSVersion": "17.0",
-      "buildVersion": "1"
+      "buildVersion": "1",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "Flight Tracker syncs your tracked flights to Apple Calendar and scans upcoming events on demand to help you import flights."
+        }
+      }
     },
     {
       "bundleIdentifier": "com.folio.audiobooks",
@@ -79,7 +92,11 @@
       "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/folio-v1.0.0-b6/folio-v1.0.0-b6.ipa",
       "size": 2661696,
       "minOSVersion": "17.0",
-      "buildVersion": "6"
+      "buildVersion": "6",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "bundleIdentifier": "com.personal.nightsky.finance",
@@ -104,7 +121,11 @@
       "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nebula-v0.3.0-b3/nebula-v0.3.0-b3.ipa",
       "size": 3389711,
       "minOSVersion": "26.0",
-      "buildVersion": "3"
+      "buildVersion": "3",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "bundleIdentifier": "com.personal.notezy.Notezy",
@@ -129,7 +150,19 @@
       "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/notezy-v1.0-b9/notezy-v1.0-b9.ipa",
       "size": 19342192,
       "minOSVersion": "26.0",
-      "buildVersion": "9"
+      "buildVersion": "9",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "Notezy reads today's events to print them on a page when you ask it to. They are read on this device, and once printed they are part of the notebook.",
+          "NSCameraUsageDescription": "Notezy uses the camera to scan paper and take photos for your notebooks.",
+          "NSFaceIDUsageDescription": "Notezy uses Face ID to open the notebooks you have locked.",
+          "NSMicrophoneUsageDescription": "Notezy records audio alongside your notes when you tap the record button.",
+          "NSPhotoLibraryAddUsageDescription": "Notezy saves the pictures and videos you export to your photo library when you choose to.",
+          "NSPhotoLibraryUsageDescription": "Notezy adds photos you pick as pages or pictures in your notebooks.",
+          "NSSpeechRecognitionUsageDescription": "Notezy writes down what was said in a recording when you ask it to. The recording is transcribed on this device."
+        }
+      }
     },
     {
       "bundleIdentifier": "com.nuvio.media",
@@ -154,7 +187,14 @@
       "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nuvio-enhanced-v1.1.0-beta.7-b167/nuvio-enhanced-v1.1.0-beta.7-b167.ipa",
       "size": 107771800,
       "minOSVersion": "18.0",
-      "buildVersion": "167"
+      "buildVersion": "167",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Use biometric authentication to unlock your primary Nuvio profile.",
+          "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
+        }
+      }
     },
     {
       "bundleIdentifier": "com.pyksel.nuviotvos",
@@ -179,7 +219,14 @@
       "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nuvio-tv-v3.5.4-b85/nuvio-tv-v3.5.4-b85.ipa",
       "size": 101435756,
       "minOSVersion": "18.0",
-      "buildVersion": "85"
+      "buildVersion": "85",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Allow NuvioTV to access your local network",
+          "NSMicrophoneUsageDescription": "This app does not require microphone access."
+        }
+      }
     }
   ],
   "news": []

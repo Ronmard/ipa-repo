@@ -36,6 +36,19 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+
+def permissions(source):
+    privacy = {}
+    with zipfile.ZipFile(source) as archive:
+        for n in archive.namelist():
+            if re.fullmatch(r"Payload/[^/]+\.app/(?:PlugIns/[^/]+\.appex/)?Info.plist", n):
+                for key, value in plistlib.loads(archive.read(n)).items():
+                    if re.fullmatch(r"NS.*UsageDescription", key) and isinstance(value, str):
+                        privacy.setdefault(key, value)
+    # All embedded signatures, including extension entitlements, have been removed.
+    return {"entitlements": [], "privacy": privacy}
+
+
 def prepare(source, tmp):
     output = tmp / "clean.ipa"
     teams = set()
@@ -163,7 +176,7 @@ def publish(args, tmp):
         platform = "tvOS" if "AppleTVOS" in info["CFBundleSupportedPlatforms"] else "iOS"
         target = ROOT / "icons" / (bundle + ".png")
         target.write_bytes(icon.read_bytes())
-        app.update(name=name, iconURL=f"{RAW}/icons/{target.name}",
+        app.update(name=name, appPermissions=permissions(ipa), iconURL=f"{RAW}/icons/{target.name}",
                    localizedDescription=f"{name} for {platform}. {latest['localizedDescription']}",
                    version=version, versionDate=date, versionDescription=latest["localizedDescription"],
                    downloadURL=url, size=ipa.stat().st_size, minOSVersion=minimum, buildVersion=build)
