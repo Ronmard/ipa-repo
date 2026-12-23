@@ -5,6 +5,32 @@
   "description": "Unsigned apps for installation with your own signing identity. Check platform and minimum OS before installing.",
   "website": "https://github.com/Ronmard/ipa-repo",
   "tintColor": "2856A8",
-  "apps": [],
+  "apps": [
+    {
+      "bundleIdentifier": "com.personal.flighttracker",
+      "developerName": "Ronmard",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-23T21:49:35Z",
+          "localizedDescription": "Initial source release for iOS.",
+          "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/flight-tracker-v1.0.0-b1/flight-tracker-v1.0.0-b1.ipa",
+          "size": 3861876,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "name": "Flight Tracker",
+      "iconURL": "https://raw.githubusercontent.com/Ronmard/ipa-repo/main/icons/com.personal.flighttracker.png",
+      "localizedDescription": "Flight Tracker for iOS. Initial source release for iOS.",
+      "version": "1.0.0",
+      "versionDate": "2026-12-23T21:49:35Z",
+      "versionDescription": "Initial source release for iOS.",
+      "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/flight-tracker-v1.0.0-b1/flight-tracker-v1.0.0-b1.ipa",
+      "size": 3861876,
+      "minOSVersion": "17.0",
+      "buildVersion": "1"
+    }
+  ],
   "news": []
 }
