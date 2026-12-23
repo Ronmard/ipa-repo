@@ -30,6 +30,31 @@
       "size": 3861876,
       "minOSVersion": "17.0",
       "buildVersion": "1"
+    },
+    {
+      "bundleIdentifier": "com.folio.audiobooks",
+      "developerName": "Ronmard",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "6",
+          "date": "2026-12-23T21:49:44Z",
+          "localizedDescription": "Initial source release for iOS.",
+          "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/folio-v1.0.0-b6/folio-v1.0.0-b6.ipa",
+          "size": 2661696,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "name": "Folio",
+      "iconURL": "https://raw.githubusercontent.com/Ronmard/ipa-repo/main/icons/com.folio.audiobooks.png",
+      "localizedDescription": "Folio for iOS. Initial source release for iOS.",
+      "version": "1.0.0",
+      "versionDate": "2026-12-23T21:49:44Z",
+      "versionDescription": "Initial source release for iOS.",
+      "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/folio-v1.0.0-b6/folio-v1.0.0-b6.ipa",
+      "size": 2661696,
+      "minOSVersion": "17.0",
+      "buildVersion": "6"
     }
   ],
   "news": []
