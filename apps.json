@@ -132,6 +132,31 @@
       "buildVersion": "9"
     },
     {
+      "bundleIdentifier": "com.nuvio.media",
+      "developerName": "Ronmard",
+      "versions": [
+        {
+          "version": "1.1.0-beta.7",
+          "buildVersion": "167",
+          "date": "2026-12-23T21:52:24Z",
+          "localizedDescription": "Initial source release of Nuvio Enhanced beta 7 for iOS.",
+          "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nuvio-enhanced-v1.1.0-beta.7-b167/nuvio-enhanced-v1.1.0-beta.7-b167.ipa",
+          "size": 107771800,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "name": "Nuvio Enhanced",
+      "iconURL": "https://raw.githubusercontent.com/Ronmard/ipa-repo/main/icons/com.nuvio.media.png",
+      "localizedDescription": "Nuvio Enhanced for iOS. Initial source release of Nuvio Enhanced beta 7 for iOS.",
+      "version": "1.1.0-beta.7",
+      "versionDate": "2026-12-23T21:52:24Z",
+      "versionDescription": "Initial source release of Nuvio Enhanced beta 7 for iOS.",
+      "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nuvio-enhanced-v1.1.0-beta.7-b167/nuvio-enhanced-v1.1.0-beta.7-b167.ipa",
+      "size": 107771800,
+      "minOSVersion": "18.0",
+      "buildVersion": "167"
+    },
+    {
       "bundleIdentifier": "com.pyksel.nuviotvos",
       "developerName": "Ronmard",
       "versions": [
