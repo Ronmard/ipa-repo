@@ -7,6 +7,31 @@
   "tintColor": "2856A8",
   "apps": [
     {
+      "bundleIdentifier": "com.ronmard.fitbridge",
+      "developerName": "Ronmard",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "6",
+          "date": "2026-12-23T21:51:03Z",
+          "localizedDescription": "Initial source release for iOS.",
+          "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/fitbridge-v1.0.0-b6/fitbridge-v1.0.0-b6.ipa",
+          "size": 557947,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "name": "FitBridge",
+      "iconURL": "https://raw.githubusercontent.com/Ronmard/ipa-repo/main/icons/com.ronmard.fitbridge.png",
+      "localizedDescription": "FitBridge for iOS. Initial source release for iOS.",
+      "version": "1.0.0",
+      "versionDate": "2026-12-23T21:51:03Z",
+      "versionDescription": "Initial source release for iOS.",
+      "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/fitbridge-v1.0.0-b6/fitbridge-v1.0.0-b6.ipa",
+      "size": 557947,
+      "minOSVersion": "17.0",
+      "buildVersion": "6"
+    },
+    {
       "bundleIdentifier": "com.personal.flighttracker",
       "developerName": "Ronmard",
       "versions": [
