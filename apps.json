@@ -80,6 +80,31 @@
       "size": 3389711,
       "minOSVersion": "26.0",
       "buildVersion": "3"
+    },
+    {
+      "bundleIdentifier": "com.pyksel.nuviotvos",
+      "developerName": "Ronmard",
+      "versions": [
+        {
+          "version": "3.5.4",
+          "buildVersion": "85",
+          "date": "2026-12-23T21:50:56Z",
+          "localizedDescription": "Initial source release for Apple TV.",
+          "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nuvio-tv-v3.5.4-b85/nuvio-tv-v3.5.4-b85.ipa",
+          "size": 101435756,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "name": "Nuvio TV",
+      "iconURL": "https://raw.githubusercontent.com/Ronmard/ipa-repo/main/icons/com.pyksel.nuviotvos.png",
+      "localizedDescription": "Nuvio TV for tvOS. Initial source release for Apple TV.",
+      "version": "3.5.4",
+      "versionDate": "2026-12-23T21:50:56Z",
+      "versionDescription": "Initial source release for Apple TV.",
+      "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nuvio-tv-v3.5.4-b85/nuvio-tv-v3.5.4-b85.ipa",
+      "size": 101435756,
+      "minOSVersion": "18.0",
+      "buildVersion": "85"
     }
   ],
   "news": []
