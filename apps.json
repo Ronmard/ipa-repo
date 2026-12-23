@@ -55,6 +55,31 @@
       "size": 2661696,
       "minOSVersion": "17.0",
       "buildVersion": "6"
+    },
+    {
+      "bundleIdentifier": "com.personal.nightsky.finance",
+      "developerName": "Ronmard",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "3",
+          "date": "2026-12-23T21:49:54Z",
+          "localizedDescription": "Initial source release for iOS.",
+          "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nebula-v0.3.0-b3/nebula-v0.3.0-b3.ipa",
+          "size": 3389711,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "name": "Nebula",
+      "iconURL": "https://raw.githubusercontent.com/Ronmard/ipa-repo/main/icons/com.personal.nightsky.finance.png",
+      "localizedDescription": "Nebula for iOS. Initial source release for iOS.",
+      "version": "0.3.0",
+      "versionDate": "2026-12-23T21:49:54Z",
+      "versionDescription": "Initial source release for iOS.",
+      "downloadURL": "https://github.com/Ronmard/ipa-repo/releases/download/nebula-v0.3.0-b3/nebula-v0.3.0-b3.ipa",
+      "size": 3389711,
+      "minOSVersion": "26.0",
+      "buildVersion": "3"
     }
   ],
   "news": []
